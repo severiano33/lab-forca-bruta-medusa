@@ -34,7 +34,7 @@ ifconfig
 
 ```
 
-> **Nota:** Nos exemplos abaixo, o IP do alvo variou entre `192.168.56.101` e `192.168.56.102` conforme a rede do VirtualBox. Substitua pelo IP atual da sua máquina alvo.
+> **Nota:** Nos exemplos abaixo, o IP do alvo é `192.168.56.102` conforme a rede do VirtualBox. Substitua pelo IP atual da sua máquina alvo.
 
 ### Passo 2: Enumeração de portas e serviços com Nmap
 
@@ -43,7 +43,7 @@ Identificar portas abertas, serviços em execução, versões e possíveis vulne
 **Varredura completa de portas TCP:**
 
 ```bash
-sudo nmap -p- -T4 192.168.56.101
+sudo nmap -p- -T4 192.168.56.102
 
 ```
 
@@ -54,7 +54,7 @@ sudo nmap -p- -T4 192.168.56.101
 **Detecção de versões, scripts padrão e sistema operacional:**
 
 ```bash
-sudo nmap -sV -sC -O 192.168.56.101
+sudo nmap -sV -sC -O 192.168.56.102
 
 ```
 
@@ -65,7 +65,7 @@ sudo nmap -sV -sC -O 192.168.56.101
 **Verificação de vulnerabilidades conhecidas:**
 
 ```bash
-sudo nmap --script vuln -p 21,22,23,25,80,139,445 192.168.56.101
+sudo nmap --script vuln -p 21,22,23,25,80,139,445 192.168.56.102
 
 ```
 
@@ -94,8 +94,8 @@ echo -e "admin\n123456\npassword\n12345678\nroot\ntest\nmsfadmin\nguest" > senha
 ### Passo 1: Enumeração do serviço FTP
 
 ```bash
-sudo nmap -sV -p 21 192.168.56.101
-sudo nmap --script vuln -p 21 192.168.56.101
+sudo nmap -sV -p 21 192.168.56.102
+sudo nmap --script vuln -p 21 192.168.56.102
 
 ```
 

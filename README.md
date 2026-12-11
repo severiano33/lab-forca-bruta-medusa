@@ -216,6 +216,8 @@ hydra -L usuarios.txt -P senhas.txt 192.168.56.102 http-post-form "/dvwa/login.p
 
 Utilize as credenciais obtidas pelo Hydra diretamente no formulário web do DVWA.
 
+* **Login:** `admin`
+* **Senha:** `password`
 * **Resultado:** Ataque bem-sucedido.
 
 ---
